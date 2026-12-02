@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Nbmap",
-            url: "https://github.com/nextbillion-ai/maps-ios-distribution/releases/download/2.4.0/maps.xcframework.zip",
-            checksum: "598ea773801c6e029c613b8ed8216d53f7d7eef7bb01d777539797a323d61b84"
+            url: "https://github.com/nextbillion-ai/maps-ios-distribution/releases/download/2.4.1-beta.1/maps.xcframework.zip",
+            checksum: "9e31ce3df4d77c9b4c6aaa5d70d8f5348a53063fe3c3814b5e81fb8c8849137c"
         )
     ]
 )
