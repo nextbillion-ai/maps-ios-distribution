@@ -22,7 +22,7 @@ In a `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/nextbillion-ai/maps-ios-distribution", from: "2.4.0")
+    .package(url: "https://github.com/nextbillion-ai/maps-ios-distribution", from: "2.5.0")
 ],
 targets: [
     .target(name: "YourTarget", dependencies: [
@@ -36,7 +36,7 @@ targets: [
 Add to your `Cartfile`:
 
 ```
-binary "https://github.com/nextbillion-ai/maps-ios-distribution/releases/download/carthage/maps.json" ~> 2.4
+binary "https://github.com/nextbillion-ai/maps-ios-distribution/releases/download/carthage/maps.json" ~> 2.5
 ```
 
 Then run `carthage update --use-xcframeworks --platform iOS` and add `Carthage/Build/Nbmap.xcframework` to your target.
